@@ -53,4 +53,6 @@ ORDER BY total_spent DESC
 LIMIT 3;
 
 -- 📝 ملاحظاتي:
---
+-- يجب التفريق بين  اسماء عمودين لهما نفس الاسم بتحديد اسم الجدول قبلة مثلا C.NAME يعني من جدول الزبائن عمود الاسم 
+-- اترتيب الاوامر كذا SELECT ← FROM ← JOIN ... ON ← WHERE ← GROUP BY ← HAVING ← ORDER BY ← LIMIT
+-- -- مع LEFT JOIN استخدمي COUNT(o.order_id) مو COUNT(*)، لأن * تعد صف الـ NULL وتعطي 1 بدل 0
