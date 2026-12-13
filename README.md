@@ -27,6 +27,7 @@ sql/04_aggregate_functions.sql      COUNT, SUM, AVG, MIN, MAX
 sql/05_group_by_having.sql          GROUP BY, HAVING
 sql/06_join.sql                     INNER JOIN, multi-table joins, revenue
 sql/07_left_join.sql                LEFT JOIN, NULL, INSERT
+sql/08_view.sql                     CREATE VIEW
 ```
 
 ## 💡 Key insights
